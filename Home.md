@@ -1,7 +1,7 @@
 # what is VATOMETH?
 
 <p align="center">
-    <img src="img/vatometh_icon.jpg"></img>
+    <img src="https://github.com/qnetics/vatometh/blob/main/img/vatometh_icon.jpg?raw=true"></img>
 </p>
  
  **_VATOMETH_** is a simple configuration management tool, It handles
